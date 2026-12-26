@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cybersecurity profile banner</title>
+  <desc id="desc">Dark navy technical banner with abstract network nodes, circuit lines, and a shield motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#102b43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8db5ce" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <path d="M0 238H250L310 178H470M770 60H900L960 120H1200M850 300V235L920 165H1200" fill="none" stroke="#2dd4bf" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M0 72H160L205 117H330M1000 0V50L1080 130H1200" fill="none" stroke="#60a5fa" stroke-opacity=".35" stroke-width="2"/>
+  <g fill="#2dd4bf">
+    <circle cx="250" cy="238" r="4"/><circle cx="470" cy="178" r="4"/><circle cx="770" cy="60" r="4"/><circle cx="960" cy="120" r="4"/><circle cx="850" cy="235" r="4"/><circle cx="920" cy="165" r="4"/>
+  </g>
+  <g transform="translate(910 62)" fill="none" stroke="url(#accent)" stroke-width="3">
+    <path d="M90 0L160 25V88C160 137 130 169 90 190C50 169 20 137 20 88V25Z" stroke-opacity=".9"/>
+    <path d="M62 94L82 114L123 69" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90" cy="0" r="3" fill="#2dd4bf" stroke="none"/>
+  </g>
+  <g fill="#dbeafe" opacity=".75" font-family="monospace" font-size="12">
+    <text x="54" y="52">SECURITY / RESEARCH / ENGINEERING</text>
+    <text x="54" y="270">AUTHORISED TESTING  ·  EVIDENCE-LED LEARNING  ·  RESPONSIBLE DISCLOSURE</text>
+  </g>
+  <rect x="54" y="78" width="4" height="112" rx="2" fill="url(#accent)"/>
+  <text x="78" y="126" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="1">THINK DEEPLY.</text>
+  <text x="78" y="174" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="500">SECURE SYSTEMS.</text>
+  <path d="M78 205H405" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+</svg>
