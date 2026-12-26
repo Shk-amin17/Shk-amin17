@@ -80,7 +80,7 @@ The following are **course-completion certificates**. They document completed le
 | DevOps and Cloud | L&T EduTech · CollegeConnect Programme | 17 July – 28 November 2025 | First Class · A+ |
 | Linux Administration | L&T EduTech · CollegeConnect Programme | 20 January – 30 April 2025 | First Class · A |
 
-Certificate files will be added to the repository's `certificates/` directory once the PDF assets are committed. Keep certificate IDs and QR codes private unless you intentionally want them publicly verifiable.
+The course details above were transcribed from the certificate PDFs provided. The original PDF files are not yet hosted in this repository; only the verified course metadata is listed here.
 
 ## How I approach security
 
