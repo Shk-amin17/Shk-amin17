@@ -72,15 +72,22 @@ I value this project because it combines software analysis, machine learning, an
 
 ## Certifications & coursework
 
-The following are **course-completion certificates**. They document completed learning; they are not presented as professional licences or industry certifications.
+### Professional certification
+
+| Credential | Issuer | Awarded | Validity |
+|---|---|---|---|
+| **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle University | 30 August 2025 | Valid until 30 August 2027 |
+
+### Additional course certificates
 
 | Course | Issuer / programme | Completion period | Result |
 |---|---|---|---|
+| Business Marketing – Technology Focus | NPTEL · IIT Kanpur (SWAYAM) | August–October 2026 · 8 weeks | **Elite** · 82% · 3 credits recommended |
 | Ethical Hacking | Tutedude | 6 September 2025 | Course completed |
 | DevOps and Cloud | L&T EduTech · CollegeConnect Programme | 17 July – 28 November 2025 | First Class · A+ |
 | Linux Administration | L&T EduTech · CollegeConnect Programme | 20 January – 30 April 2025 | First Class · A |
 
-The course details above were transcribed from the certificate PDFs provided. The original PDF files are not yet hosted in this repository; only the verified course metadata is listed here.
+*Credential names, dates, results, and validity above are transcribed from the five certificate documents provided. Original PDF files are not yet hosted in this repository.*
 
 ## How I approach security
 
