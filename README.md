@@ -1,90 +1,111 @@
-<!--
-  GitHub profile README for Shk-amin17.
-  Keep claims evidence-based and update the project/skills sections as work evolves.
--->
+<!-- Profile README: evidence-based, beginner-to-developing skill level. -->
 
 <div align="center">
-
-# Sheikh Amin
-### Cybersecurity Student | Security Research & Ethical Hacking
-
-<p>
-  <a href="https://github.com/Shk-amin17">
-    <img src="https://img.shields.io/badge/GitHub-Shk--amin17-181717?style=for-the-badge&logo=github" alt="GitHub profile">
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-0A7B63?style=for-the-badge" alt="Cybersecurity">
-  <img src="https://img.shields.io/badge/Status-Actively%20Learning-2563EB?style=for-the-badge" alt="Actively learning">
-</p>
-
-*Building practical security skills through hands-on labs, experimentation, and documented projects.*
-
+  <img src="assets/profile-banner.svg" alt="Sheikh Amin | Cybersecurity, Ethical Hacking and Security Research" width="100%" />
+  <h1>Sheikh Amin Rehman</h1>
+  <h3>Cybersecurity Student · Ethical Hacking · Security Research · Security Engineering</h3>
+  <p>
+    <a href="https://github.com/Shk-amin17"><img src="https://img.shields.io/badge/GitHub-Shk--amin17-111827?style=flat-square&logo=github" alt="GitHub"></a>
+    <img src="https://img.shields.io/badge/Focus-Cybersecurity-0f766e?style=flat-square" alt="Cybersecurity">
+    <img src="https://img.shields.io/badge/Approach-Hands--on%20learning-2563eb?style=flat-square" alt="Hands-on learning">
+  </p>
+  <p><em>Understanding systems. Finding patterns. Building security skills responsibly.</em></p>
 </div>
 
 ---
 
-## About
+## Profile
 
-I’m a B.Tech student in **Computer Science and Engineering (Cybersecurity)**. I’m developing my skills in ethical hacking and defensive security by studying how systems, networks, and applications work—and how they can be tested responsibly.
+I’m a **B.Tech Computer Science and Engineering student specializing in Cybersecurity at Sir Padampat Singhania University**. I’m building a strong foundation across offensive security, defensive security, Linux administration, networking, and software-based security analysis.
 
-I value practical learning, careful documentation, and explaining not only **what** a tool does, but also **why** a technique works and how to use it safely.
+My interests sit at the intersection of three areas:
 
-- **Current focus:** Linux, networking fundamentals, security testing, and Python.
-- **Security interests:** penetration testing, vulnerability assessment, red-team concepts, and application security.
-- **Approach:** learn the fundamentals, practise in authorised labs, record the methodology, and communicate findings clearly.
+- **Ethical hacking:** understanding attack surfaces, enumeration, and how weaknesses can be identified in authorised environments.
+- **Security research:** investigating how software behaves, analysing evidence, and learning to distinguish real security issues from assumptions.
+- **Cybersecurity engineering:** using programming, automation, system knowledge, and repeatable workflows to improve security.
 
-## Technical toolkit
+I enjoy breaking complex problems into smaller parts, looking for patterns, and documenting the reasoning behind a result. My current level is developing: I focus on building fundamentals through coursework, practical labs, and collaborative projects rather than overstating experience.
 
-The tools and topics below reflect my current learning and hands-on practice—not a claim of professional mastery.
+## Current learning focus
 
-| Area | Tools / topics |
+| Domain | Topics I'm developing |
 |---|---|
-| Programming & scripting | Python, Bash |
-| Operating systems | Linux, Kali Linux, Windows fundamentals |
-| Networking | TCP/IP, ports and services, network reconnaissance |
-| Security tools | Nmap, Wireshark, Burp Suite, Metasploit |
-| Security practice | Enumeration, vulnerability assessment, lab-based testing |
+| Operating systems | Linux administration, Kali Linux, Windows fundamentals |
+| Networking | TCP/IP, ports and services, network discovery, enumeration |
+| Security testing | Reconnaissance, vulnerability assessment, web application testing in authorised labs |
+| Programming | Python and Bash for scripting, analysis, and automation |
+| Security research | Static code analysis, evidence-based methodology, model evaluation |
+| Cloud & DevOps | Core DevOps and cloud concepts; Linux-based administration |
 
-## Selected project
+## Tools & technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="Linux">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Nmap-2C5AA0?style=flat-square" alt="Nmap">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" alt="Metasploit">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=flat-square" alt="SHAP">
+</p>
+
+*These represent tools and technologies I have studied or used in learning and project contexts; they are not a claim of professional-level mastery.*
+
+## Featured collaborative project
 
 ### [SPIDER — Malicious Package Detection](https://github.com/HSR-009/SPIDER)
-**Team project**
 
-A project focused on detecting potentially malicious software packages using static code analysis and machine-learning techniques.
+**Team project · Python · Static analysis · Machine learning · Streamlit · SHAP**
+
+SPIDER explores the detection of potentially malicious software packages through code analysis and machine-learning methods.
 
 My documented contributions include:
-- Feature pipeline and baseline model work, including calibration and prediction — [PR #17](https://github.com/HSR-009/SPIDER/pull/17).
-- Adversarial batch generation, normalisation, and a Streamlit model observatory — [PR #25](https://github.com/HSR-009/SPIDER/pull/25).
-- Reviewing methodology and reports against project evidence — [PR #29](https://github.com/HSR-009/SPIDER/pull/29).
 
-**Technologies:** Python, Streamlit, SHAP.
+- **Feature pipeline and baseline modelling:** worked on feature processing, leakage-aware baseline models, calibration, and prediction — [Pull Request #17](https://github.com/HSR-009/SPIDER/pull/17).
+- **Adversarial batch workflow and model observatory:** contributed batch generation, normalisation, and a Streamlit-based model observatory — [Pull Request #25](https://github.com/HSR-009/SPIDER/pull/25).
+- **Methodology and report review:** reviewed and corrected project methodology and reporting against available evidence — [Pull Request #29](https://github.com/HSR-009/SPIDER/pull/29).
 
-## What I’m working towards
+I value this project because it combines software analysis, machine learning, and the discipline of validating conclusions against evidence.
 
-- Strengthening networking, Linux, and operating-system fundamentals.
-- Building repeatable security-testing labs and documenting each experiment.
-- Improving Python scripting for security automation and analysis.
-- Learning to write clear vulnerability reports with evidence, impact, and remediation.
+## Certifications & coursework
 
-## Responsible security
+The following are **course-completion certificates**. They document completed learning; they are not presented as professional licences or industry certifications.
 
-All security testing and demonstrations are intended for systems I own or have explicit permission to assess. I support responsible disclosure and safe, legal security research.
+| Course | Issuer / programme | Completion period | Result |
+|---|---|---|---|
+| Ethical Hacking | Tutedude | 6 September 2025 | Course completed |
+| DevOps and Cloud | L&T EduTech · CollegeConnect Programme | 17 July – 28 November 2025 | First Class · A+ |
+| Linux Administration | L&T EduTech · CollegeConnect Programme | 20 January – 30 April 2025 | First Class · A |
 
-## Documentation
+Certificate files will be added to the repository's `certificates/` directory once the PDF assets are committed. Keep certificate IDs and QR codes private unless you intentionally want them publicly verifiable.
 
-I aim to make each project understandable and reproducible. Project documentation should cover:
+## How I approach security
 
-- Purpose, scope, and architecture.
-- Prerequisites and setup instructions.
-- Usage examples and expected output.
-- Methodology, limitations, and known issues.
-- Security considerations and references.
+1. **Understand the system first** — map the scope, architecture, and expected behaviour.
+2. **Test with permission** — use isolated labs, owned systems, or explicitly authorised targets.
+3. **Collect evidence** — preserve commands, outputs, observations, and reproducible steps.
+4. **Validate findings** — check assumptions, assess impact, and avoid unsupported claims.
+5. **Communicate clearly** — document limitations, remediation ideas, and lessons learned.
+
+## Goals
+
+- Deepen my understanding of networking, Linux, operating systems, and application security.
+- Improve Python scripting for security analysis and automation.
+- Build well-documented, reproducible security labs and projects.
+- Develop stronger vulnerability analysis and technical reporting skills.
+- Continue contributing to collaborative security and software projects.
 
 ## Connect
 
 - **GitHub:** [@Shk-amin17](https://github.com/Shk-amin17)
+- **University:** Sir Padampat Singhania University
+- **Degree:** B.Tech · Computer Science and Engineering (Cybersecurity)
 
 ---
 
 <div align="center">
-  <sub>Learning in public • Building responsibly • Documenting the process</sub>
+  <sub>Learn continuously · Verify with evidence · Build responsibly</sub>
 </div>
